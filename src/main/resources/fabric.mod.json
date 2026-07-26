@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "sodium-fullscreen-fix",
+  "version": "${version}",
+  "name": "Sodium Fullscreen Fix",
+  "description": "进入新服务器时重新应用 Cubes Without Borders 的无边框全屏，修复 Sodium 与光影组合下偶发的方块不渲染问题。",
+  "authors": [
+    "Justice-ocr"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.sodiumfix.SodiumFullscreenFix"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "cubes-without-borders": ">=3.0.0"
+  },
+  "suggests": {
+    "sodium": ">=0.8.0"
+  }
+}

@@ -10,7 +10,7 @@
 - Java 21 或更高版本
 - Fabric Loader 0.19.3 或更高版本
 - Fabric API
-- Cubes Without Borders 3.0.0 或更高版本
+- Cubes Without Borders 3.0.0-build.14 或更高版本
 - Sodium 0.8.x（建议安装）
 
 ## 构建
@@ -19,7 +19,7 @@
 .\gradlew.bat build
 ```
 
-构建产物位于 `build/libs/sodium-fullscreen-fix-4.1.0+1.21.11.jar`。
+构建产物位于 `build/libs/sodium-fullscreen-fix-4.1.1+1.21.11.jar`。
 
 ## 工作方式
 

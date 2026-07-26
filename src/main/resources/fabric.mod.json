@@ -19,7 +19,7 @@
     "fabric-api": "*",
     "minecraft": "1.21.11",
     "java": ">=21",
-    "cubes-without-borders": ">=3.0.0"
+    "cubes-without-borders": ">=3.0.0-build.14"
   },
   "suggests": {
     "sodium": ">=0.8.0"
